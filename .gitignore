@@ -1,0 +1,73 @@
+# Environment variables
+.env
+.env.local
+!.env.example
+
+# ⚠️ Telethon session files — DO NOT COMMIT (contain auth)
+*.session
+*.session-journal
+phone_checker_session*
+temp_checker*
+reverify_session*
+
+# ⚠️ PII — phone numbers and check results
+phone_numbers.txt
+phone_check_results_*.csv
+phone_check_results_*.json
+check_progress.csv
+check_progress.json
+check_progress_registered_*.csv
+reverify_progress.json
+reverify_false_positives.csv
+reverify_registered.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Build / packaging
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.whl
+.installed.cfg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
